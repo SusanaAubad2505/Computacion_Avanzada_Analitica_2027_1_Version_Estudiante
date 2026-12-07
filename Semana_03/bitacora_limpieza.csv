@@ -1,0 +1,6 @@
+problema,evidencia,accion,justificacion
+Categorías de sensor inconsistentes,Espacios y mayúsculas/minúsculas,Eliminar espacios y convertir a minúsculas,Las etiquetas representan el mismo sensor
+Duplicado exacto,Fila idéntica repetida,Eliminar una copia,Se asume un error de duplicación del archivo
+Posición no numérica,Texto no convertible,Convertir a faltante y excluir de análisis cinemático,No se puede calcular posición/velocidad sin ese dato
+Tiempo negativo,Tiempo transcurrido menor que cero,Marcar como faltante,Contradice la definición temporal adoptada
+Temperatura extrema,Candidato según regla IQR,Conservar y marcar para revisión,Un valor extremo no demuestra por sí solo un error
